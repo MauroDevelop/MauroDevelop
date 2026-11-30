@@ -4,8 +4,6 @@
 
   <h3 align="center">Estudiante de Desarrollo de Software & Backend Developer</h3>
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=20C20E&background=00000000&center=true&vCenter=true&width=435&lines=Backend+Development+Path+2026;TypeScript+%26+Node.js;Building+Secure+REST+APIs" alt="Typing SVG" />
-
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
@@ -14,23 +12,11 @@
 
 <img alt="Spinning Cat" align="right" width="190" src="https://c.tenor.com/NzrqQHFBVz8AAAAj/kitty-transparent.gif">
 
-Me llamo **Mauro Algañaraz**. Hace poco más de un año descubrí la programación y decidí transformar mi curiosidad en carrera profesional. Actualmente estoy cursando la **Tecnicatura Superior en Desarrollo de Software**, donde he consolidado bases fuertes en lógica, matemática, programación básica, bases de datos e inglés técnico.
+Me llamo Mauro Algañaraz y soy estudiante de segundo año de la Tecnicatura Superior en Desarrollo de Software (con certificación intermedia como Programador Junior / Desarrollador Full Stack Junior). Me enfoco principalmente en el desarrollo backend pero tambien me gusta el diseño de UI y los entornos Linux.
 
-Mi enfoque principal para este 2026 es dominar el ecosistema del lado del servidor, poniendo especial énfasis en la arquitectura y la seguridad. Además del código, tengo un gran interés por el **pixel art y el desarrollo de videojuegos indie**, una pasión que influye mucho en mi estilo de diseño y en la personalidad de mis proyectos.
+Me interesan los sistemas tanto a bajo nivel (Arch Linux, redes TCP/IP, sockets y contenedores) como a alto nivel (arquitectura en capas, principios SOLID, modelado UML y patrones de diseño). Trabajo tanto individualmente como con la colaboración en equipo mediante Git y GitHub. Además del código, realizo animaciones web/UI, el pixel art y el desarrollo de videojuegos.
 
 <br clear="right"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-### Actualmente trabajando en...
-
-#### 🎓 [Backend Development Path 2026](https://github.com/MauroDevelop/learning-path-2026)
-Estoy documentando todo mi proceso de aprendizaje avanzado en este repositorio, aplicando buenas prácticas y patrones de diseño. Mis avances y aplicaciones incluyen:
-
-- **Arquitectura y Core:** Desarrollo con **TypeScript** y **Node.js**. Implementación de Arquitectura en capas, Programación Orientada a Objetos (OOP) e Inyección de Dependencias.
-- **APIs y Datos:** Servidores RESTful con **Express v5**, gestión de base de datos con **Prisma ORM** (y transacciones) conectando a **MySQL/TiDB**, y manejo de archivos con **Multer** y **Cloudinary**.
-- **Seguridad y Calidad:** Autenticación y autorización mediante **JWT**, **Bcrypt** y políticas **RBAC** (Roles). Validación estricta de datos con **Zod**, y configuración de **CORS**.
-- **Testing y DevOps:** Pruebas unitarias y de integración utilizando **Jest** y **Supertest**. Documentación de endpoints con **OpenAPI/Swagger**, y contenedorización con **Docker** para despliegues en **Render**.
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
