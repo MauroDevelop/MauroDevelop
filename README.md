@@ -1,3 +1,7 @@
+<img src="https://github.com/MauroDevelop/MauroDevelop/blob/main/banner.png?raw=true" width="100%" alt="Banner bosque pixel art" />
+
+<br />
+
 <div align="center">
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=28&duration=1&pause=1000&color=F7F7F7&center=true&vCenter=true&width=680&lines=%C2%A1Hola+mundo,+soy+Mauro!" alt="¡Hola mundo, soy Mauro!" />
